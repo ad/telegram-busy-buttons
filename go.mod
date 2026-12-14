@@ -6,7 +6,7 @@ require (
 	github.com/go-telegram/bot v1.31.1
 	github.com/tdewolff/minify/v2 v2.25.0
 	golang.org/x/exp v0.0.0-20241108190413-2d47ceb2692f
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require github.com/tdewolff/parse/v2 v2.25.0 // indirect
